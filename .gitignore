@@ -1,0 +1,42 @@
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+
+# ===== Go =====
+backend/bin/
+backend/server
+*.exe
+*.test
+*.out
+*.prof
+
+# ===== Node (frontend has its own, this is a safety net) =====
+node_modules/
+dist/
+dist-ssr/
+
+# ===== Docker =====
+*.tar
+*.tar.gz
+
+# ===== IDE / Editor =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Reasonix =====
+.reasonix/
+
+# ===== Logs =====
+*.log
+logs/
+npm-debug.log*

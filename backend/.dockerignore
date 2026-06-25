@@ -1,0 +1,6 @@
+bin/
+server
+*.exe
+.env*
+.git/
+README.md
